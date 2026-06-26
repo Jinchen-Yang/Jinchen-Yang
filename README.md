@@ -33,8 +33,8 @@
 ### GitHub Activity
 
 <p align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=Jinchen-Yang&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&theme=github_dark" alt="stats"/>
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jinchen-Yang&layout=compact&langs_count=8&hide_border=true&theme=github_dark" alt="top langs"/>
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=Jinchen-Yang&show_icons=true&count_private=true&hide_border=true&theme=github_dark" alt="stats"/>
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jinchen-Yang&layout=compact&langs_count=8&hide_border=true&theme=github_dark&hide=html,css,stylus,scss,less&exclude_repo=Cloudlay-a-theme-of-Astro,theme-of-blog,TrendRadar,byrdocs-archive" alt="top langs"/>
 </p>
 
 <p align="center">
